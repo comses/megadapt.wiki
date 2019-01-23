@@ -17,7 +17,23 @@ For R, first we need to determine what dependencies exist and set packrat to tra
 
 general finding all dependencies packaging flow:
 
-1. install packrat
-2. install devtools
-3. install glmmADMB
-4. packrat snapshot (@cpritcha can fill in more details here)
+```R
+install.packages("packrat")
+packrat::init(infer.dependencies=FALSE)
+install.packages("devtools")
+devtools::install_github("bbolker/glmmADMB")
+```
+
+Then call `packrat::snapshot` which will return a error listing all the missing packages. Copy that list of missing packages into a vector.
+
+```R
+packages <- c('BBmisc', 'BH', 'DT', 'ParamHelpers', 'RColorBrewer', 'RJSONIO', 'RcppArmadillo', 'base64enc', 'bindr', 'bindrcpp', 'checkmate', 'colorspace', 'crosstalk', 'data.table', 'dplyr', 'ecr', 'fansi', 'fastmatch', 'gbm', 'ggplot2', 'gramEvol', 'gridExtra', 'gtable', 'hexbin', 'htmltools', 'htmlwidgets', 'httpuv', 'labeling', 'later', 'lazyeval', 'leaflet', 'maptools', 'markdown', 'mco', 'misc3d', 'munsell', 'parallelMap', 'pillar', 'pkgconfig', 'plogr', 'plot3D', 'plotly', 'png', 'promises', 'pscl', 'purrr', 'raster', 'reshape2', 'scales', 'shiny', 'shinydashboard', 'shinythemes', 'smoof', 'sourcetools', 'sp', 'tibble', 'tidyr', 'tidyselect', 'utf8', 'viridis', 'viridisLite', 'xtable', 'yaml')
+```
+
+Then install those missing packages
+
+```R
+install.packages(packages)
+```
+
+and call `packrat::snapshot()` to save the lock file. Save the lock file. Now dependencies are properly tracked.
