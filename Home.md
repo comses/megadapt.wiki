@@ -37,3 +37,7 @@ install.packages(packages)
 ```
 
 and call `packrat::snapshot()` to save the lock file. Save the lock file. Now dependencies are properly tracked.
+
+Link to UNAM repository:
+https://github.com/sostenibilidad-unam/SHV
+
