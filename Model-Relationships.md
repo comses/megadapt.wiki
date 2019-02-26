@@ -6,10 +6,10 @@ Component Relationships
 #### Inputs
 
 - water_scarcity_model
-  - study_data
-    - CRITICO
-    - antiguedad_Ab
-    - V_SAGUA
+- study_data
+  - CRITICO
+  - antiguedad_Ab
+  - V_SAGUA
 
 #### Outputs
 
@@ -39,13 +39,13 @@ Component Relationships
 #### Inputs
 
 - ponding_models
-  - study_data
-    - f_prec_v
-    - f_esc
-    - n_tramos
-    - q100
-    - bombeo_tot
-    - rejillas
+- study_data
+  - f_prec_v
+  - f_esc
+  - n_tramos
+  - q100
+  - bombeo_tot
+  - rejillas
 
 #### Outputs
 
