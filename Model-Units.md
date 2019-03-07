@@ -1,7 +1,7 @@
 | Variable Name                      | Units                    | Meaning                             |
 |------------------------------------|--------------------------|-------------------------------------|
 | abastecimi                         |                          |                            |
-| AGEB_ID                            |                          |                            |
+| AGEB_ID                            | None                     | census block id            |
 | antiguedad_Ab                      |                          |                            |
 | antiguedad_D                       |                          |                            |
 | BASURA                             |                          |                            |
